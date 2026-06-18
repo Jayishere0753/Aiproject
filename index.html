@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jay Rana's Ai Human Detection Tool</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- TensorFlow.js and PoseNet model -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/posenet"></script>
+</head>
+<body>
+    <div class="cyber-container">
+        <header>
+            <h1 class="neon-text">Jay Rana's ai human detection tool</h1>
+            <p class="subtitle">Biometric Scan • Neural Mapping • Real-time</p>
+        </header>
+
+        <main>
+            <div id="loader" class="loader">
+                <div class="glitch-text" data-text="SYNCING NEURAL LINK...">SYNCING NEURAL LINK...</div>
+                <div class="scanner-bar"></div>
+            </div>
+            
+            <div id="videoContainer" class="video-wrapper" style="display: none;">
+                <video id="webcam" autoplay muted playsinline></video>
+                <canvas id="canvas"></canvas>
+                <div class="thermal-overlay"></div>
+                <div class="scan-line"></div>
+            </div>
+
+            <div class="controls">
+                <button id="toggleCamera" class="cyber-btn">Start Human Scan</button>
+            </div>
+        </main>
+
+        <footer>
+            <div class="status-bar">
+                <div class="status-item">
+                    <span class="label">STATUS:</span>
+                    <span id="status" class="value">READY</span>
+                </div>
+                <div class="status-item">
+                    <span class="label">BODIES:</span>
+                    <span id="bodyCount" class="value">0</span>
+                </div>
+                <div class="status-item">
+                    <span class="label">FPS:</span>
+                    <span id="fps" class="value">--</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
